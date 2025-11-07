@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.dll
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs and cache
+*.log
+logs/
+logs/**
+.tensorboard/
+.cache/
+.pip-cache/
+**/pip-wheel-metadata/
+
+# Checkpoints / models / results
+files/
+results/
+checkpoints/
+*.ckpt
+*.ckpt.*
+*.h5
+*.hdf5
+*.tflite
+*.onnx
+
+# Datasets (large files not to be versioned)
+BraTS_data/
+data/
+datasets/
+
+# Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE / OS
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# Gradio cache
+gradio_cached_examples/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+~$*
